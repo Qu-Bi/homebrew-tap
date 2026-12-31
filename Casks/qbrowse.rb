@@ -2,7 +2,7 @@ cask "qbrowse" do
   arch arm: "arm64"
 
   version "1.7.0"
-  sha256 "a373f6c2c901e0a36ef71941638cef4ccc93df294957c683680845f12fcbb548"
+  sha256 "0052a8847443122f7ebcb454c6c402c9bdc3fa25a7a975b8dec47a967e577e2a"
 
   url "https://github.com/Qu-Bi/QBrowse/releases/download/v#{version}/QBrowse-#{version}-#{arch}.dmg"
   name "QBrowse"
